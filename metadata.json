@@ -1,0 +1,6 @@
+{
+  "name": "CRISEL Solutions — Firmas Electrónicas en Ecuador",
+  "description": "Obtén tu firma electrónica en Ecuador en minutos, 100% en línea y con validación biométrica facial. Válida para SRI, facturación electrónica, Quipux, SENAE y SERCOP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
