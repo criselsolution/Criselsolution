@@ -29,6 +29,7 @@ import { WhatsAppIcon } from './components/WhatsAppIcon';
 import { HeroSection } from './components/HeroSection';
 import { RequestModal } from './components/RequestModal';
 import { CriselLogo } from './components/CriselLogo';
+import { GuidedChatbot } from './components/GuidedChatbot';
 
 const HERO_WHATSAPP_URL = buildWhatsAppUrl(
   'Hola, quiero asesoría para obtener mi firma electrónica con validación biométrica.'
@@ -573,7 +574,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-[#34D399] hover:text-emerald-300 transition-colors font-medium"
                   >
-                    <WhatsAppIcon className="h-4 w-4" />
+                    <WhatsAppIcon className="h-4 w-4 shrink-0" />
                     <span className="font-mono tabular-nums">{WHATSAPP_DISPLAY}</span>
                   </a>
                 </li>
@@ -599,19 +600,11 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Floating WhatsApp Button (compact, respects 15% mobile sticky cap) */}
-      <a
-        href={FLOATING_WHATSAPP_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Asesoría directa por WhatsApp"
-        className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 rounded-full bg-[#10B981] hover:bg-[#059669] text-white px-4 py-3 sm:px-5 sm:py-3.5 shadow-lg transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10B981] focus-visible:ring-offset-2"
-      >
-        <WhatsAppIcon className="h-5 w-5 shrink-0" />
-        <span className="hidden sm:inline text-sm font-semibold whitespace-nowrap">
-          WhatsApp
-        </span>
-      </a>
+      {/* Guided Chatbot & Direct WhatsApp Floating Dock */}
+      <GuidedChatbot
+        whatsappUrl={FLOATING_WHATSAPP_URL}
+        onSelectPlanForModal={openModalWithPlan}
+      />
 
       {/* Quick Request Modal */}
       <RequestModal

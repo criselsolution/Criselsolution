@@ -17,7 +17,7 @@ export interface PlanHighlightItem {
 }
 
 export const WHATSAPP_NUMBER = '593995169542';
-export const WHATSAPP_DISPLAY = '0995 169 542';
+export const WHATSAPP_DISPLAY = '099 516 9542';
 export const CONTACT_EMAIL = 'criselsolution@gmail.com';
 
 export function buildWhatsAppUrl(message: string): string {
